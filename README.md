@@ -23,7 +23,7 @@ Module responsible for formatting and injecting the 24-hour horizon forecast vec
 Processing of historical data at a 15-minute resolution (and 10-second load data).
 
 * **Calendar Data & Meteo Data:** 1-D Lookup Tables that extract historical weather and calendar conditions.
-* **PV Panel Physical Modeling:** Calculation of the photovoltaic system efficiency based on nominal parameters (445W at STC, temperature coefficients, and 95% inverter efficiency).
+* **PV Panel Physical Modeling:** Calculation of the photovoltaic system efficiency based on nominal parameters.
 * **Load Data:** Reading of the total electrical load with support for multiple sampling rates ($f_s = 10s$ and $f_s = 15min$).
 
 ### 3. Load Forecast
